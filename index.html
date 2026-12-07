@@ -166,6 +166,12 @@ section{padding:130px 0}
 @media (max-width:820px){.steps{grid-template-columns:1fr 1fr}}
 @media (max-width:520px){.steps{grid-template-columns:1fr}}
 
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.skills div{background:var(--card);border-radius:var(--r-md);padding:28px;border-top:4px solid var(--blue)}
+.skills h3{font-size:21px;margin-bottom:8px}
+.skills p{color:var(--muted);font-size:16px}
+@media (max-width:820px){.skills{grid-template-columns:1fr 1fr}}@media (max-width:520px){.skills{grid-template-columns:1fr}}
 /* stack */
 .stack{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .stack div{background:var(--card);border-radius:var(--r-md);padding:26px}
@@ -383,11 +389,14 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 
 <section id="stack" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><h2>Tools I work with</h2><p class="lede">The stack behind the stores and the campaigns.</p></div>
-    <div class="stack">
-      <div><h3>Development</h3><ul><li>Next.js</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Tailwind CSS</li><li>Nginx</li><li>WordPress</li><li>Elementor</li><li>WooCommerce</li></ul></div>
-      <div><h3>Marketing</h3><ul><li>Meta Ads Manager</li><li>Facebook and Instagram ads</li><li>Retargeting</li><li>Audience segmentation</li><li>A/B testing</li><li>Media buying</li></ul></div>
-      <div><h3>Tracking and data</h3><ul><li>Meta Pixel</li><li>Conversions API</li><li>Google Tag Manager</li><li>Server-side GTM</li><li>Google Analytics 4</li><li>Data analysis</li></ul></div>
+    <div class="sec-head"><h2>Core skills</h2><p class="lede">The six things I do every day for the brands I work with.</p></div>
+    <div class="skills">
+      <div><h3>Meta Ads</h3><p>Facebook and Instagram campaigns that are planned, tested and scaled for sales.</p></div>
+      <div><h3>Google Tag Manager</h3><p>Clean tag setup for Meta Pixel, GA4 and every event your ads need.</p></div>
+      <div><h3>Server-side tracking</h3><p>Conversions API through server-side GTM, so purchases are counted even when browsers block them.</p></div>
+      <div><h3>Full-stack development</h3><p>Front end to database with Next.js, React, Node.js and PostgreSQL.</p></div>
+      <div><h3>E-commerce development</h3><p>Stores, multi-vendor marketplaces and ERP software built around how you sell.</p></div>
+      <div><h3>Social media marketing</h3><p>Content and campaigns that grow a brand's audience and turn it into customers.</p></div>
     </div>
   </div>
 </section>
