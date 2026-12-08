@@ -530,11 +530,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <div>
       <img class="me" src="photo.jpg" alt="Azwad Ahshaf Hossain" width="800" height="1000" loading="lazy">
       <h2>A developer who thinks like a marketer</h2>
-      <p class="lede" style="margin-top:24px">I started building e-commerce sites in 2023 and soon moved into performance marketing, because a beautiful store means little without the right traffic. Today I also run NextGen, my own e-commerce SaaS platform that lets anyone launch a professional online store without writing code.</p>
+      <p class="lede" style="margin-top:24px">I started building e-commerce sites in 2023 and soon moved into performance marketing, because a beautiful store means little without the right traffic. Today I build online stores, multi-vendor marketplaces and ERP software for growing brands, and help them reach the right customers.</p>
       <p class="lede" style="margin-top:16px">I study Computer Science and Engineering at Southeast University in Dhaka, and I work with clients remotely.</p>
     </div>
     <ol class="timeline">
-      <li><span class="when">2025 to now</span><h3>Founder, NextGen</h3><p>Building a multi-tenant e-commerce SaaS website builder for online sellers.</p></li>
       <li><span class="when">2025 to now</span><h3>Performance marketing specialist</h3><p>Meta ads and tracking for Arabian Cloth, Ahlam Leather, Azwad Leather, Mustura Fashion and more.</p></li>
       <li><span class="when">2023 to now</span><h3>E-commerce web developer</h3><p>14 live brand stores, from fashion to organic food.</p></li>
       <li><span class="when">Dec 2023 to now</span><h3>BSc in CSE, Southeast University</h3><p>Computer Science and Engineering.</p></li>
@@ -584,7 +583,7 @@ const stores=[
 const url=s=>`https://${s}.nextgenweb.shop/`;
 // wall: keep intimates out of the moving wall
 const wallSet=stores.filter(s=>s[3]!=='intimates');
-const shot=s=>`<a class="shot" href="${url(s[0])}" target="_blank" rel="noopener" aria-label="Visit ${s[1]}"><div class="bar"><i></i><i></i><i></i><span>${s[0]}.nextgenweb.shop</span></div><img src="${s[0]}.webp" alt="${s[1]} store homepage" loading="lazy" width="960" height="600"></a>`;
+const shot=s=>`<a class="shot" href="${url(s[0])}" target="_blank" rel="noopener" aria-label="Visit ${s[1]}"><div class="bar"><i></i><i></i><i></i><span>${s[1]}</span></div><img src="${s[0]}.webp" alt="${s[1]} store homepage" loading="lazy" width="960" height="600"></a>`;
 const half=Math.ceil(wallSet.length/2);
 const A=wallSet.slice(0,half),B=wallSet.slice(half);
 rowA.innerHTML=[...A,...A,...A].map(shot).join('');
